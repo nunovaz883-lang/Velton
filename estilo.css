@@ -180,6 +180,7 @@ h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 .preco { font-weight: 600; font-size: 20px; letter-spacing: -0.015em; }
 .vazio { border: 1px solid var(--borda); padding: 28px 24px; color: var(--suave); max-width: 640px; }
 .vazio a { color: var(--preto); font-weight: 600; }
+.bloco-acessorios .intro { margin-bottom: 24px; }
 
 /* ---------- Botões ---------- */
 [hidden] { display: none !important; }

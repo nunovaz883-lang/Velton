@@ -37,5 +37,13 @@ window.SITE = {
   // A marca é só de elétricos: a lista fica vazia até haver o primeiro carro, com fotografia real.
   // Exemplo (apagar as barras // para usar):
   // { modelo: "Marca Modelo", ano: 2022, km: "35 000", combustivel: "Elétrico", preco: "00 000 € (IVA incluído)", detalhes: "Bateria 00 kWh, estado da bateria 00 %. Origem: país.", foto: "imagens/nome-da-foto.jpg" },
-  viaturas: []
+  viaturas: [],
+
+  // Acessórios para elétricos (wallbox, cabos, tapetes…). Cada produto é um bloco { ... } separado por vírgula.
+  // Campos: nome, categoria, disponibilidade, entrega, garantia, detalhes, preco, foto. Os que ficarem vazios não aparecem.
+  // Enquanto a lista estiver vazia, a secção «Acessórios para elétricos» não aparece no site.
+  // Só pôr aqui o que a empresa tem em stock ou consegue entregar. Preço sempre com a indicação de IVA.
+  // Exemplo (apagar as barras // para usar):
+  // { nome: "Nome do produto", categoria: "Cabos", disponibilidade: "Em stock", entrega: "2 a 3 dias úteis", garantia: "3 anos", detalhes: "Uma frase curta com o essencial.", preco: "00,00 € (IVA incluído)", foto: "imagens/nome-da-foto.jpg" },
+  produtos: []
 };

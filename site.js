@@ -86,6 +86,48 @@
     }
   }
 
+  // Acessórios para elétricos (wallbox, cabos, tapetes…). A secção só aparece quando há produtos em dados.js.
+  var blocoProdutos = document.getElementById("acessorios");
+  var listaProdutos = document.getElementById("lista-produtos");
+  var ICONE_PRODUTO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2v5M15 2v5"/><path d="M6 7h12v3a6 6 0 0 1-12 0V7z"/><path d="M12 16v6"/></svg>';
+  function produtoCartao(p) {
+    var cartao = el("article", "viatura produto");
+    var imagem = el("div", "viatura-imagem");
+    if (p.foto) {
+      var img = el("img");
+      img.src = p.foto;
+      img.alt = p.nome || "Produto";
+      img.loading = "lazy";
+      imagem.appendChild(img);
+    } else {
+      imagem.innerHTML = ICONE_PRODUTO; // ícone fixo, escrito aqui
+    }
+    var corpo = el("div", "viatura-corpo");
+    corpo.appendChild(el("h3", "", p.nome || "Produto"));
+    var etiquetas = el("ul", "etiquetas");
+    [p.categoria, p.disponibilidade, p.entrega && "Entrega: " + p.entrega, p.garantia && "Garantia: " + p.garantia].forEach(function (t) {
+      if (t) etiquetas.appendChild(el("li", "", t));
+    });
+    if (etiquetas.children.length) corpo.appendChild(etiquetas);
+    if (p.detalhes) corpo.appendChild(el("p", "suave", p.detalhes));
+    if (p.preco) corpo.appendChild(el("p", "preco", p.preco));
+    var botao = el("a", "btn btn-contorno", "Encomendar");
+    botao.href = "#contacto";
+    botao.addEventListener("click", function () {
+      var msg = document.getElementById("c-mensagem");
+      if (msg) msg.value = "Quero encomendar: " + (p.nome || "") + (p.preco ? " (" + p.preco + ")" : "") + ".";
+    });
+    corpo.appendChild(botao);
+    cartao.appendChild(imagem);
+    cartao.appendChild(corpo);
+    return cartao;
+  }
+  var produtos = SITE.produtos || [];
+  if (blocoProdutos && listaProdutos && produtos.length) {
+    produtos.forEach(function (p) { listaProdutos.appendChild(produtoCartao(p)); });
+    blocoProdutos.hidden = false;
+  }
+
   // Contactos (só mostra os que estão preenchidos)
   var contactos = document.getElementById("lista-contactos");
   if (contactos) {

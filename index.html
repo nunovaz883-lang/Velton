@@ -43,8 +43,8 @@
         </figure>
 
         <div class="factos">
-          <div class="facto"><strong>100% elétrico</strong><span>seleção verificada</span></div>
-          <div class="facto"><strong>Europa → Portugal</strong><span>origem verificada</span></div>
+          <div class="facto"><strong>100% elétrico</strong><span>seleção própria</span></div>
+          <div class="facto"><strong>Europa → Portugal</strong><span>origem europeia</span></div>
           <div class="facto" data-servico="transporte"><strong>Por reserva</strong><span>transporte privado</span></div>
         </div>
       </div>
@@ -54,7 +54,7 @@
     <section id="marca" class="secao">
       <div class="container estreito">
         <p class="micro">O que é a VELTON</p>
-        <p class="declaracao">A VELTON seleciona, importa e vende automóveis elétricos na Europa, com origem verificada e entrega acompanhada.</p>
+        <p class="declaracao">A VELTON seleciona, importa e vende automóveis elétricos na Europa, com origem europeia e entrega acompanhada.</p>
         <p class="suave">Sempre elétricos, sem exceção.</p>
       </div>
     </section>
@@ -64,7 +64,7 @@
       <div class="container">
         <h2 id="titulo-servicos">Uma marca. <span data-sem-transporte="Dois">Três</span> serviços<span class="ponto">.</span></h2>
         <ol class="indice">
-          <li><a href="#venda"><span class="micro">01 / V</span><span class="indice-nome">Venda</span><span class="indice-texto">Elétricos selecionados, origem verificada.</span><span class="seta" aria-hidden="true">→</span></a></li>
+          <li><a href="#venda"><span class="micro">01 / V</span><span class="indice-nome">Venda</span><span class="indice-texto">Elétricos selecionados, origem europeia.</span><span class="seta" aria-hidden="true">→</span></a></li>
           <li><a href="#importacao"><span class="micro">02 / I</span><span class="indice-nome">Importação</span><span class="indice-texto">Da Europa para Portugal, processo claro.</span><span class="seta" aria-hidden="true">→</span></a></li>
           <li data-servico="transporte"><a href="#transporte"><span class="micro">03 / T</span><span class="indice-nome">Transporte</span><span class="indice-texto">Privado, discreto, por reserva.</span><span class="seta" aria-hidden="true">→</span></a></li>
         </ol>
@@ -75,7 +75,7 @@
     <section id="venda" class="secao secao-linha">
       <div class="container">
         <p class="micro">01 / V — Venda</p>
-        <h2>Elétricos selecionados, origem verificada<span class="ponto">.</span></h2>
+        <h2>Elétricos selecionados, origem europeia<span class="ponto">.</span></h2>
         <p class="intro">Carro em destaque, dados à vista. Cada elétrico é apresentado com fotografia real e os dados técnicos à frente.</p>
 
         <div class="detalhes">
@@ -87,6 +87,13 @@
 
         <h3 class="subtitulo">Disponíveis agora</h3>
         <div id="lista-viaturas" class="lista-v" aria-live="polite"></div>
+
+        <!-- ACESSÓRIOS PARA ELÉTRICOS: esta parte fica escondida até haver o primeiro produto em dados.js (lista "produtos"). -->
+        <div id="acessorios" class="bloco-acessorios" hidden>
+          <h3 class="subtitulo">Acessórios para elétricos</h3>
+          <p class="intro">Produtos escolhidos para quem conduz um elétrico. Veja o que está disponível e encomende por WhatsApp ou email.</p>
+          <div id="lista-produtos" class="lista-v" aria-live="polite"></div>
+        </div>
       </div>
     </section>
 
@@ -99,7 +106,7 @@
           <p class="intro">Da Europa para Portugal, processo claro. Procuramos o carro, tratamos da compra, do transporte e da legalização, e acompanhamo-lo até à entrega.</p>
 
           <dl class="dados">
-            <div><dt>Origem</dt><dd>Europa, verificada</dd></div>
+            <div><dt>Origem</dt><dd>Europa</dd></div>
             <div><dt>Processo</dt><dd>Acompanhado até à entrega</dd></div>
             <div><dt>Dados</dt><dd>Técnicos, à vista</dd></div>
           </dl>

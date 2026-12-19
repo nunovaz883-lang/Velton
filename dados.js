@@ -17,10 +17,10 @@ window.SITE = {
   },
 
   // Redes sociais: só aparecem no rodapé quando tiverem o endereço completo.
-  // (A conta velton.pt ainda não está criada nem confirmada.)
+  // Instagram: conta velton.pt (nome VELTON). Facebook: Página «Velton» (ainda sem nome de utilizador curto).
   redes: {
-    instagram: "",  // ex.: "https://www.instagram.com/velton.pt"
-    facebook: ""    // ex.: "https://www.facebook.com/velton.pt"
+    instagram: "https://www.instagram.com/velton.pt/",
+    facebook: "https://www.facebook.com/profile.php?id=61597445054399"
   },
 
   // Interruptores do site (true = aparece, false = fica escondido).

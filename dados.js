@@ -11,7 +11,7 @@ window.SITE = {
   contactos: {
     email: "geral@velton.pt",
     telefone: "938 069 030",
-    whatsapp: "351938069030",   // só números, com indicativo
+    whatsapp: "",   // vazio = sem WhatsApp no site; para ligar, escrever só números com indicativo
     morada: "",   // vazio = a morada não aparece no site (retirada em 18/12/2026)
     nif: "517777290"   // NIF da empresa (identificação obrigatória num site de empresa)
   },

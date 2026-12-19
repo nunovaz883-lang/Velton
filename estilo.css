@@ -181,6 +181,8 @@ h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 .vazio { border: 1px solid var(--borda); padding: 28px 24px; color: var(--suave); max-width: 640px; }
 .vazio a { color: var(--preto); font-weight: 600; }
 .bloco-acessorios .intro { margin-bottom: 24px; }
+.bloco-wallbox { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--borda); }
+.bloco-wallbox .intro { margin-bottom: 24px; }
 
 /* ---------- Botões ---------- */
 [hidden] { display: none !important; }

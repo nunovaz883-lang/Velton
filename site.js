@@ -128,6 +128,15 @@
     blocoProdutos.hidden = false;
   }
 
+  // Wallbox em casa: o botão abre o WhatsApp com uma mensagem pronta (sem WhatsApp, fica a ligação para o contacto).
+  var botaoWallbox = document.getElementById("wallbox-botao");
+  if (botaoWallbox && C.whatsapp) {
+    botaoWallbox.href = "https://wa.me/" + C.whatsapp.replace(/\D/g, "") + "?text=" + encodeURIComponent("Olá! Quero saber mais sobre a instalação de uma wallbox em casa.");
+    botaoWallbox.target = "_blank";
+    botaoWallbox.rel = "noopener";
+    botaoWallbox.textContent = "Falar por WhatsApp";
+  }
+
   // Contactos (só mostra os que estão preenchidos)
   var contactos = document.getElementById("lista-contactos");
   if (contactos) {
